@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2-2-geb83ddb9" orientation="isometric" renderorder="right-down" width="14" height="11" tilewidth="1024" tileheight="512" infinite="0" nextlayerid="6" nextobjectid="1">
+ <tileset firstgid="1" source="atlas_iso.tsx"/>
+ <layer id="3" name="eau" width="14" height="11">
+  <data encoding="base64" compression="zlib">
+   eJxjYCANiJCoHgSkgViGDH3k2DXc9Q3VsAQAXSsBIw==
+  </data>
+ </layer>
+ <layer id="1" name="sol" width="14" height="11">
+  <data encoding="base64" compression="zlib">
+   eJwTZGBgECQBC5GoHoTFgViCgBpFKtlFC33Y3EZLfZSGJT3ChFR9ANWICo4=
+  </data>
+ </layer>
+ <layer id="4" name="rive bas" width="14" height="11">
+  <data encoding="base64" compression="zlib">
+   eJxjYCANCJOoHgQkgViKDH3k2DXc9Q3VsAQASG8BEg==
+  </data>
+ </layer>
+ <layer id="2" name="objets" width="14" height="11">
+  <data encoding="base64" compression="zlib">
+   eJxjYKAMqGIR40BiOxHQZwXErEDMjkMdLv1KQMxG0HWogBGIXbCYyw/EGnj0MUPVOzBA3AsCfEAsAMRqUL4Lmh4mIGYBYmckOV4orQ7E7kS4lxNK2wOxLgP2sEYHjkDMzYDqPxUg9oCycYUnFxDzIPFB6mDuRvcbOQAAatEHCA==
+  </data>
+ </layer>
+ <layer id="5" name="potager" width="14" height="11">
+  <data encoding="base64" compression="zlib">
+   eJxjYBgFAwG8BtoBdAYAR8gASw==
+  </data>
+ </layer>
+</map>
